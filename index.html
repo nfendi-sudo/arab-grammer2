@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة نوفل - المراجعة النحوية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2b5876;
+            --secondary-color: #4e4376;
+            --accent-color: #ff6b6b;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        .header p {
+            margin: 10px 0 0;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Tabs Styling */
+        .tabs-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .tab-btn {
+            background-color: #e0e0e0;
+            border: none;
+            padding: 12px 30px;
+            font-size: 1.2rem;
+            font-family: 'Tajawal', sans-serif;
+            font-weight: bold;
+            color: #555;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .tab-btn:hover {
+            background-color: #d5d5d5;
+            transform: translateY(-2px);
+        }
+
+        .tab-btn.active {
+            background-color: var(--accent-color);
+            color: white;
+            box-shadow: 0 4px 10px rgba(255, 107, 107, 0.4);
+        }
+
+        /* Content Styling */
+        .tab-content {
+            display: none;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            animation: fadeIn 0.4s ease-in-out;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px dashed #ddd;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: var(--secondary-color);
+            margin-top: 20px;
+        }
+
+        .rule-box {
+            background-color: #f8f9fa;
+            border-right: 5px solid var(--accent-color);
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .example {
+            color: #007600;
+            font-weight: bold;
+        }
+
+        ul {
+            padding-right: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            background-color: #ffeaa7;
+            padding: 0 5px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>منصة نوفل التعليمية</h1>
+            <p>المراجعة الشاملة: البدل، الحال، والتمييز</p>
+        </div>
+
+        <div class="tabs-container">
+            <button class="tab-btn active" onclick="openTab(event, 'badal')">درس البدل</button>
+            <button class="tab-btn" onclick="openTab(event, 'hal')">درس الحال</button>
+            <button class="tab-btn" onclick="openTab(event, 'tamyeez')">درس التمييز</button>
+        </div>
+
+        <div id="badal" class="tab-content active">
+            <h2>البدل وعطف البيان</h2>
+            <div class="rule-box">
+                <strong>التعريف:</strong> هو تابع مقصود بالحكم يمهد له بذكر المبدل منه قبله، ويمكن أن يحل محله.
+            </div>
+            
+            <h3>أنواع البدل:</h3>
+            <ul>
+                <li><strong>1. بدل مطابق (كل من كل):</strong> وفيه يتطابق البدل والمبدل منه تماماً.<br>
+                    <span class="example">مثال: عدل الخليفةُ عمرُ.</span> (عمر هو الخليفة، والخليفة هو عمر).
+                </li>
+                <li><strong>2. بدل جزء من كل:</strong> يكون البدل جزءاً مادياً ملموساً من المبدل منه (ويتصل بضمير يعود عليه غالباً).<br>
+                    <span class="example">مثال: قرأت الكتابَ نصفَهُ.</span> (نصفه: بدل منصوب).
+                </li>
+                <li><strong>3. بدل اشتمال:</strong> يكون البدل مما يشتمل عليه المبدل منه (شيء معنوي غير ملموس).<br>
+                    <span class="example">مثال: أعجبني الطالبُ خُلُقُهُ.</span> (خلقه: بدل مرفوع).
+                </li>
+            </ul>
+
+            <h3>🎯 ثوابت إعرابية هامة في البدل (للبكالوريا):</h3>
+            <div class="rule-box">
+                <ul>
+                    <li>اسم الإشارة + <span class="highlight">اسم معرّف بـ (ال)</span> = <strong>بدل مطابق</strong>. <br><span class="example">(هذا الطالبُ مجتهدٌ)</span>.</li>
+                    <li>أيها / أيتها + <span class="highlight">اسم جامد</span> = <strong>بدل</strong>. <br><span class="example">(يا أيها الرجلُ)</span>.</li>
+                    <li>اللقب أو الوظيفة + <span class="highlight">اسم علم</span> = <strong>بدل مطابق</strong>. <br><span class="example">(جاء المهندسُ أحمدُ)</span>.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="hal" class="tab-content">
+            <h2>أحكام الحال</h2>
+            <div class="rule-box">
+                <strong>التعريف:</strong> اسم نكرة، منصوب، يبين هيئة صاحبه (المعرفة) عند وقوع الفعل. ونسأل عنه بـ (كيف؟).
+            </div>
+
+            <h3>أنواع الحال:</h3>
+            <ul>
+                <li><strong>1. حال مفردة:</strong> ليست جملة ولا شبه جملة.<br>
+                    <span class="example">مثال: رجع القائدُ منتصراً.</span> (منتصراً: حال منصوبة).
+                </li>
+                <li><strong>2. حال جملة (فعلية أو اسمية):</strong> يجب أن تشتمل على رابط (الواو، أو الضمير، أو كلاهما).<br>
+                    <span class="example">مثال (جملة اسمية): اصطف الجنودُ وسيوفهم مشهورة.</span><br>
+                    <span class="example">مثال (جملة فعلية): مضى العدوُ (يجرُّ أذيال الهزيمة).</span>
+                </li>
+                <li><strong>3. حال شبه جملة:</strong> (ظرف أو جار ومجرور).<br>
+                    <span class="example">مثال: رأيت العصفورَ (بين الأغصان).</span>
+                </li>
+            </ul>
+
+            <h3>🎯 القاعدة الذهبية:</h3>
+            <div class="rule-box">
+                الجمل بعد <span class="highlight">المعارف</span> أحوال، والجمل بعد <span class="highlight">النكرات</span> صفات.<br>
+                - جاء الرجلُ (يضحك) ➔ الجملة الفعلية في محل نصب <strong>حال</strong>.<br>
+                - جاء رجلٌ (يضحك) ➔ الجملة الفعلية في محل رفع <strong>صفة/نعت</strong>.
+            </div>
+        </div>
+
+        <div id="tamyeez" class="tab-content">
+            <h2>أحكام التمييز</h2>
+            <div class="rule-box">
+                <strong>التعريف:</strong> اسم نكرة، منصوب، جامد غالباً، يزيل الإبهام عن كلمة أو جملة قبله. ونسأل عنه بـ (ماذا؟ أو من أي ناحية؟).
+            </div>
+
+            <h3>أنواع التمييز:</h3>
+            <ul>
+                <li><strong>1. تمييز المفرد (تمييز الذات):</strong> يوضح كلمة واحدة مبهمة قبله، ويأتي بعد:<br>
+                    - <strong>الأعداد:</strong> <span class="example">في القسم عشرون طالباً.</span><br>
+                    - <strong>المقادير (الوزن، الكيل، المساحة):</strong> <span class="example">اشتريت كيلوغراماً تفاحاً / زرعت هكتاراً قمحاً.</span>
+                </li>
+                <li><strong>2. تمييز الجملة (تمييز النسبة):</strong> يوضح غموضاً في الجملة ككل، وغالباً يكون محولاً عن (فاعل، مفعول به، أو مبتدأ).<br>
+                    <span class="example">مثال: طابَ المكانُ هواءً.</span> (أصلها: طاب هواءُ المكان).
+                </li>
+            </ul>
+
+            <h3>🎯 مواضع ثابتة لتمييز الجملة:</h3>
+            <div class="rule-box">
+                يعرب الاسم النكرة المنصوب <strong>تمييزاً</strong> إذا جاء بعد:<br>
+                <ul>
+                    <li><strong>أفعل التفضيل:</strong> <span class="example">أنا أكثرُ منك مالاً.</span></li>
+                    <li><strong>أسلوب التعجب:</strong> <span class="example">ما أجمله منظراً!</span></li>
+                    <li><strong>الأفعال التي تدل على الزيادة والامتلاء:</strong> (ازداد، امتلأ، كفى، فاض، طاب). <br><span class="example">ازددتُ يقيناً / كفى بالله شهيداً.</span></li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function openTab(evt, tabName) {
+            // إخفاء كل المحتوى
+            let tabContents = document.getElementsByClassName("tab-content");
+            for (let i = 0; i < tabContents.length; i++) {
+                tabContents[i].classList.remove("active");
+            }
+
+            // إزالة التفعيل من كل الأزرار
+            let tabBtns = document.getElementsByClassName("tab-btn");
+            for (let i = 0; i < tabBtns.length; i++) {
+                tabBtns[i].classList.remove("active");
+            }
+
+            // إظهار المحتوى المطلوب وتفعيل الزر
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+
+</body>
+</html>
